@@ -1,14 +1,20 @@
 let num1 = Number(prompt("Enter first number:"));
 let num2 = Number(prompt("Enter second number:"));
 
-let addition = num1 + num2;
-let subtraction = num1 - num2;
-let multiplication = num1 * num2;
-let division = num1 / num2;
+let operation = prompt("Choose an operation: add, subtract, multiply, divide");
 
-console.log("Addition:", addition);
-console.log("Subtraction:", subtraction);
-console.log("Multiplication:", multiplication);
-console.log("Division:", division);
-
-console.log("Mathematical Expression:", (num1 + num2) * (num1 - num2));
+if (operation === "add") {
+    console.log("Addition:", num1 + num2);
+}
+else if (operation === "subtract") {
+    console.log("Subtraction:", num1 - num2);
+}
+else if (operation === "multiply") {
+    console.log("Multiplication:", num1 * num2);
+}
+else if (operation === "divide") {
+    console.log("Division:", num1 / num2);
+}
+else {
+    console.log("Invalid operation!");
+}
